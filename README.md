@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Vladyslav Nykypanchuk — Full-Stack Developer" width="100%" />
-</div>
+
 
 <div align="center">
 
